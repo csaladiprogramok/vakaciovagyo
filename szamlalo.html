@@ -1475,35 +1475,35 @@ body.persely-modal-open{overflow:hidden}
 }
 .fo-modal-card{
   overflow:hidden;
-  background:linear-gradient(155deg,#0d1726 0%,#14243a 48%,#09111e 100%);
-  border:1px solid rgba(220,190,112,.32);
+  background:#fffdf5;
+  border:1px solid rgba(224,176,74,.32);
   box-shadow:0 30px 90px rgba(0,0,0,.48), inset 0 1px 0 rgba(255,255,255,.07);
 }
 .fo-modal-card .persely-modal-close{
-  color:#f2d58a;
-  background:rgba(8,15,26,.76);
+  color:#18345e;
+  background:#fff;
   border:1px solid rgba(232,204,137,.34);
   box-shadow:0 8px 24px rgba(0,0,0,.28);
   backdrop-filter:blur(8px);
 }
-.fo-modal-card .persely-modal-close:hover{background:rgba(28,40,58,.94)}
+.fo-modal-card .persely-modal-close:hover{background:#f7f7f7}
 .fo-modal-title{
-  color:#f4dfaa;
-  background:linear-gradient(90deg,rgba(218,180,91,.12),rgba(255,255,255,.035),rgba(218,180,91,.08));
+  color:#333;
+  background:#fffdf5;
   border-bottom:1px solid rgba(226,194,116,.20);
-  text-shadow:0 2px 14px rgba(0,0,0,.35);
+  text-shadow:none;
 }
 .fo-modal-body{
   position:relative;
   padding:34px 22px 38px;
   text-align:center;
-  background:radial-gradient(circle at 50% 12%,rgba(210,177,96,.12),transparent 38%);
+  background:linear-gradient(135deg,#fff7c9,#ffe6a8);
 }
 .fo-kicker{
   font-size:.72rem;
   font-weight:850;
   letter-spacing:2.5px;
-  color:#c8ae70;
+  color:#665b3d;
   margin-bottom:18px;
 }
 .fo-persely-visual{
@@ -1513,9 +1513,9 @@ body.persely-modal-open{overflow:hidden}
   padding:32px 24px 27px;
   border-radius:26px;
   box-sizing:border-box;
-  background:linear-gradient(145deg,rgba(255,255,255,.075),rgba(255,255,255,.025));
-  border:1px solid rgba(231,202,132,.28);
-  box-shadow:0 22px 55px rgba(0,0,0,.30), inset 0 1px 0 rgba(255,255,255,.08);
+  background:#fff9da;
+  border:1px solid #e0b04a;
+  box-shadow:0 22px 55px rgba(224,176,74,.20), inset 0 1px 0 rgba(255,255,255,.08);
   backdrop-filter:blur(10px);
 }
 .fo-persely-visual::before{
@@ -1556,26 +1556,26 @@ body.persely-modal-open{overflow:hidden}
   font-size:2.65rem;
   font-weight:950;
   line-height:1;
-  color:#f2d487;
+  color:#155e75;
   letter-spacing:-1.5px;
   text-shadow:0 3px 18px rgba(218,180,91,.15);
 }
-.fo-amount{margin-top:12px;font-size:1.38rem;font-weight:900;color:#f7f8fb}
-.fo-goal{margin-top:8px;font-size:.8rem;font-weight:700;color:#9eabba;letter-spacing:.25px}
+.fo-amount{margin-top:12px;font-size:1.38rem;font-weight:900;color:#155e75}
+.fo-goal{margin-top:8px;font-size:.8rem;font-weight:700;color:#665b3d;letter-spacing:.25px}
 .fo-progress{
   height:12px;
   margin-top:24px;
   padding:2px;
   border-radius:999px;
-  background:#08111d;
+  background:#f1dfab;
   border:1px solid rgba(255,255,255,.08);
   overflow:hidden;
-  box-shadow:inset 0 2px 5px rgba(0,0,0,.45);
+  box-shadow:inset 0 2px 5px rgba(0,0,0,.10);
 }
 .fo-progress-fill{
   height:100%;
   border-radius:999px;
-  background:linear-gradient(90deg,#a77b28,#e3c46f,#fff0b1,#c49336);
+  background:linear-gradient(90deg,#ffe274,#ffb648);
   box-shadow:0 0 16px rgba(226,193,105,.32);
   transition:width 1s ease;
 }
@@ -1730,7 +1730,7 @@ body.persely-modal-open{overflow:hidden}
 <body>
 <div class="menu-overlay" id="menuOverlay" onclick="closeMenu()" aria-hidden="true"></div>
 
-   <!-- MODAL: automatikusan nyitjuk betöltéskor -->
+   <!-- MODAL: automatikusan nyitjuk betöltéskor 
   <div class="modal" id="imgModal" role="dialog" aria-modal="true" aria-label="Kép megnyitva">
     <div class="modal__content">
       <img
@@ -1741,7 +1741,7 @@ body.persely-modal-open{overflow:hidden}
       />
     </div>
   </div>
-
+-->
   <!-- MENÜSÁV -->
   <div class="navbar">
     <a href="index.html" class="logo">VakációVágyó 2027</a>
@@ -1756,7 +1756,9 @@ body.persely-modal-open{overflow:hidden}
       <a href="https://csaladiprogramok.github.io/nyaralaskereso/">NYARALÁSKERESŐ</a>
       <a href="eldujra.html">ÉLD ÚJRA</a>
       <a href="akciok.html">AKCIÓK</a>
+      <!-----
       <a href="rangom.html">RANGOM</a>
+      ----->
       <a href="tovabbiak.html">TOVÁBBIAK</a>
       <a href="https://csaladiprogramok.github.io/csaladiprogramjaink/fooldal"><i style="color: red;">KILÉPÉS</i></a>
     </div>
@@ -1910,7 +1912,7 @@ body.persely-modal-open{overflow:hidden}
     });
 
     // Összesített érték
-    const currentValue = 405000;
+    const currentValue = 350000;
     const maxValue = 1200000;
 
     // ÚJ: Félretett (összesítő)
@@ -1919,7 +1921,7 @@ body.persely-modal-open{overflow:hidden}
     // Egyéni értékek (befizetett)
     const sandorValue = 0;
     const szilviaValue = 0;
-    const kristofValue = 400000;
+    const kristofValue = 350000;
     const sandorGoal = 500000;
     const szilviaGoal = 200000;
     const kristofGoal = 500000;
@@ -2112,6 +2114,9 @@ setInterval(updateCountdown, 60000);
         <div class="fo-progress"><div id="foPerselyFill" class="fo-progress-fill" style="width:0"></div></div>
       </div>
     </div>
+    <div class="bizonylatok-resz">
+      <a class="bizonylat-letoltes" href="befizetesek.html">📄 Bizonylatai</a>
+    </div>
   </div>
 </div>
 
@@ -2134,7 +2139,7 @@ setInterval(updateCountdown, 60000);
     <div class="bizonylatok-resz">
       <h3 class="bizonylatok-cim">📄 BónuszPersely bizonylatai</h3>
       <div class="bizonylatok-lista" id="bonuszBizonylatok">
-       
+       <!---
         <div class="bizonylat-kartya">
           <div class="bizonylat-nev">Név: Orosz Kristóf</div>
           <div class="bizonylat-datum">2026.09.17.</div>
@@ -2148,6 +2153,7 @@ setInterval(updateCountdown, 60000);
           <div class="bizonylat-osszeg">2 000 + 1 000 = 3000 Ft</div>
           <a class="bizonylat-letoltes" href="https://drive.google.com/file/d/1kwiv9HLtt17mtmIGi4lAg1zt1QkruS7u/view?usp=sharing" download>Letöltés</a>
         </div>
+        ---->
        <!------
         <div class="bizonylat-ures">Jelenleg nincs közzétett bizonylat.</div>
       --->
@@ -2201,7 +2207,7 @@ setInterval(updateCountdown, 60000);
 const FO_PERSELY_OSSZEG = 350000;
 const FO_PERSELY_CEL = 1200000;
 
-const BONUSZ_PERSELY_OSSZEG = 5000;
+const BONUSZ_PERSELY_OSSZEG = 0;
 const BONUSZ_PERSELY_CEL = 50000;
 
 const REPÉRSELY_OSSZEG = 0;
